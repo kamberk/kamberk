@@ -1,0 +1,4 @@
+# Keep text files LF in the repo and on checkout, so SVGs built on
+# Windows and on the GitHub runner are byte-identical.
+* text=auto eol=lf
+*.woff2 binary
