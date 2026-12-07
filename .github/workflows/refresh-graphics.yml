@@ -1,0 +1,47 @@
+# Rebuilds the README graphics so the month labels on the contribution
+# graph stay current. Commits only when an SVG actually changed.
+name: Refresh README graphics
+
+on:
+  schedule:
+    - cron: "0 5 1 * *" # 05:00 UTC on the 1st of every month
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-graphics
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install font tools
+        run: pip install fonttools brotli
+
+      - name: Generate SVGs
+        run: python scripts/generate.py
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- assets; then
+            echo "Graphics are up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git commit -m "Refresh README graphics"
+          git push

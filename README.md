@@ -43,19 +43,24 @@ const kambo = {
 
 ### 02 / stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,mysql,nextjs,react,tailwind,js,html,css,go,cs,git,vscode,windows&theme=dark&perline=14">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,mysql,nextjs,react,tailwind,js,html,css,go,cs,git,vscode,windows&theme=light&perline=14">
-  <img alt="PHP, Laravel, MySQL, Next.js, React, Tailwind CSS, JavaScript, HTML, CSS, Go, C#, Git, VS Code, Windows" src="https://skillicons.dev/icons?i=php,laravel,mysql,nextjs,react,tailwind,js,html,css,go,cs,git,vscode,windows&theme=dark&perline=14" width="100%">
-</picture>
+I don't have a house language: the project decides. Web, backend, mobile or desktop, these are the tools I ship with.
 
-| When the job is… | I reach for |
-| :-- | :-- |
-| Admin panels, portals and record systems on shared hosting | PHP · MySQL |
-| Bigger admin panels | Laravel · Filament |
-| Sites where speed decides | Next.js · React · Tailwind |
-| Windows services and tools | Go · C# |
-| Talking to other systems | SEF e-invoicing · eOtpremnice · TaxCore E-SDC · Halkbank and OTP card payments · IPS QR · Ananas · Shoppster |
+<table>
+  <tr>
+    <th>Frontend</th>
+    <th>Backend</th>
+    <th>Mobile &amp; desktop</th>
+    <th>Data &amp; tooling</th>
+  </tr>
+  <tr>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,tailwind&theme=dark&perline=3"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,tailwind&theme=light&perline=3"><img alt="React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS" src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,tailwind&theme=dark&perline=3"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,php,laravel,dotnet,go&theme=dark&perline=3"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,php,laravel,dotnet,go&theme=light&perline=3"><img alt="Node.js, Express, PHP, Laravel, .NET, Go" src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,dotnet,go&theme=dark&perline=3"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,cs,androidstudio,windows&theme=dark&perline=3"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,cs,androidstudio,windows&theme=light&perline=3"><img alt="Flutter, Dart, Kotlin, C#, Android Studio, Windows" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,cs,androidstudio,windows&theme=dark&perline=3"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,git,github,npm,vscode&theme=dark&perline=3"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,git,github,npm,vscode&theme=light&perline=3"><img alt="MongoDB, MySQL, Git, GitHub, npm, VS Code" src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,npm,vscode&theme=dark&perline=3"></picture></td>
+  </tr>
+</table>
+
+**Systems I've connected to:** SEF e-invoicing · eOtpremnice · TaxCore E-SDC · Halkbank and OTP card payments · IPS QR · Ananas · Shoppster
 
 <sub>kavon.dev itself scores 100 on Lighthouse, on mobile and on desktop.</sub>
 

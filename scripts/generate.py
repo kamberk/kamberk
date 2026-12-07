@@ -51,7 +51,7 @@ STATUS = "AVAILABLE FOR NEW PROJECTS"
 # (command, output) pairs typed into the hero terminal, in order.
 TERMINAL = [
     ("whoami", "kambo, founder @ kavon.dev"),
-    ("cat stack", "php · laravel · next.js · go · c#"),
+    ("ls stack/", "web/ backend/ mobile/ desktop/"),
     ("uptime", "coding since 2017 · clients since 2021"),
     ("hours", "mon-fri 09:00-17:00 CET · same-day reply"),
 ]
@@ -165,7 +165,8 @@ class Face:
         return units * size / self.upm + ls * len(text)
 
     def css(self, chars: set[str]) -> str:
-        font = TTFont(self.path)
+        # Keep the font's own timestamp so the same input always gives the same SVG.
+        font = TTFont(self.path, recalcTimestamp=False)
         opts = subset.Options()
         opts.hinting = False
         opts.desubroutinize = True
