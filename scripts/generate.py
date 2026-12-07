@@ -2,7 +2,7 @@
 """
 Builds every SVG that README.md shows and writes it to ../assets.
 
-    pip install fonttools brotli
+    pip install -r scripts/requirements.txt   # pinned, so local and CI output match
     python scripts/generate.py              # contribution graph dated today
     python scripts/generate.py 2026-12-07   # contribution graph dated a fixed day
 

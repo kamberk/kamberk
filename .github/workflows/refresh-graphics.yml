@@ -29,7 +29,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install font tools
-        run: pip install fonttools brotli
+        run: pip install -r scripts/requirements.txt
 
       - name: Generate SVGs
         run: python scripts/generate.py
